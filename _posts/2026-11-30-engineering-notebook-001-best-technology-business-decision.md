@@ -7,6 +7,11 @@ categories: ["Engineering", "Architecture"]
 tags: ["software engineering", "software architecture", "csharp", "dotnet", "engineering decisions", "maintainability", "performance", "developer productivity"]
 series: "The Engineering Notebook"
 entry: 1
+image:
+  path: /assets/img/posts/engineering-notebook-001.webp
+  alt: "Graph-paper notebook cover for Entry 001 with a technology trade-off table, scoring pseudocode, and an architecture sketch."
+  width: 1440
+  height: 810
 ---
 
 **The Engineering Notebook | Entry 001**  
