@@ -1,15 +1,15 @@
 ---
 layout: post
 title: "Are We Overengineering Software?"
-date: 2026-12-07 00:00:00 -0800
+date: 2026-12-06 09:00:00 -0800
 description: "How overengineering, scope creep, technical debt, and AI can add unnecessary complexity to software, and why planning and focusing on the MVP matter."
 categories: ["Engineering", "Architecture"]
 tags: ["software engineering", "software architecture", "overengineering", "scope creep", "technical debt", "mvp", "ai"]
 series: "The Engineering Notebook"
 entry: 2
 image:
-  path: /assets/img/posts/engineering-notebook-002.svg
-  alt: "Graph-paper notebook with pseudocode illustrating when to implement required features and when to add future features to the backlog."
+  path: /assets/img/posts/engineering-notebook-002.webp
+  alt: "Graph-paper notebook with MVP and backlog pseudocode, an illustrative complexity-over-time chart, and a quote about planning."
   width: 1440
   height: 810
 ---
