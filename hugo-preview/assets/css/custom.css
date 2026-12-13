@@ -1,0 +1,6 @@
+/* Wider technical articles on desktop; retain the theme's responsive layout. */
+@media (min-width: 1024px) {
+  article .article-content { max-width: 60rem; width: 100%; min-width: 0; }
+  article .prose { max-width: 60rem; }
+  article .article-content pre { max-width: 100%; overflow-x: auto; }
+}
