@@ -1,0 +1,32 @@
+name: Hugo Blowfish preview
+on:
+  push:
+    branches: [experiment/hugo-blowfish]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: hugo-preview
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+          cache: false
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: 'latest'
+          extended: true
+      - run: hugo mod tidy
+      - run: hugo --environment preview --baseURL / --relativeURLs --minify
+      - run: |
+          test -f public/index.html
+          test -f public/posts/engineering-notebook-003-software-has-a-life-after-the-original-developer-leaves/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blowfish-preview
+          path: hugo-preview/public
