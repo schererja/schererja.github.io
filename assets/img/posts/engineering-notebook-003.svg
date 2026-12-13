@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+<title id="title">The Engineering Notebook 003 — Software Has a Life After the Original Developer Leaves</title>
+<desc id="desc">Graph-paper notebook showing a single point of knowledge contrasted with shared documentation and understanding across a team.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b5c5ce" stroke-width="1" opacity=".36"/></pattern>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4 0 8" fill="none" stroke="#34596b" stroke-width="1.5"/></marker>
+  <g id="person" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="0" cy="-13" r="12"/><path d="M-23 25V18Q-23 2 0 2T23 18V25"/></g>
+</defs>
+<rect width="1440" height="810" fill="#eae6da"/>
+<rect x="29" y="24" width="1382" height="762" rx="9" fill="#faf8ed" stroke="#b5b4a9" stroke-width="2"/>
+<rect x="29" y="24" width="1382" height="762" rx="9" fill="url(#grid)"/>
+<path d="M81 24V786" stroke="#ca8179" stroke-width="2" opacity=".7"/>
+<g font-family="Georgia,serif" fill="#243743">
+<text x="112" y="76" font-family="monospace" font-size="23" font-weight="bold" letter-spacing="2">THE ENGINEERING NOTEBOOK</text>
+<text x="1353" y="76" text-anchor="end" font-family="monospace" font-size="22" fill="#526c78">ENTRY 003</text>
+<path d="M112 94H1350" stroke="#496b7b" stroke-width="2"/>
+<text x="112" y="158" font-size="52" font-weight="bold">Software Has a Life After</text>
+<text x="112" y="220" font-size="52" font-weight="bold">the Original Developer Leaves</text>
+<path d="M114 236Q544 240 1040 233" stroke="#bc8650" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<g font-family="monospace" fill="#243743">
+<rect x="112" y="274" width="590" height="315" rx="13" fill="#faf8ed" fill-opacity=".86" stroke="#607984" stroke-width="2.2"/>
+<rect x="726" y="274" width="624" height="315" rx="13" fill="#faf8ed" fill-opacity=".86" stroke="#607984" stroke-width="2.2"/>
+<text x="137" y="311" font-size="23" font-weight="bold" fill="#a74c42">01 / KNOWLEDGE SILO</text>
+<text x="751" y="311" font-size="23" font-weight="bold" fill="#356d61">02 / SHARED KNOWLEDGE</text>
+<g color="#a74c42"><use href="#person" x="407" y="379"/></g>
+<text x="407" y="428" text-anchor="middle" font-size="18">one developer</text>
+<path d="M407 441V479" stroke="#34596b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="303" y="487" width="208" height="50" rx="6" fill="#f4e5d9" stroke="#a74c42" stroke-width="2"/>
+<text x="407" y="518" text-anchor="middle" font-size="19" font-weight="bold">CORE SYSTEM</text>
+<path d="M441 353L460 372M460 353L441 372" stroke="#a74c42" stroke-width="4" stroke-linecap="round"/>
+<text x="407" y="569" text-anchor="middle" font-size="19" fill="#a74c42">bus factor = 1</text>
+<g color="#356d61"><use href="#person" x="842" y="365"/><use href="#person" x="1038" y="365"/><use href="#person" x="1234" y="365"/></g>
+<path d="M842 397V412L981 445M1038 397V439M1234 397V412L1095 445" stroke="#34596b" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<rect x="898" y="448" width="280" height="47" rx="6" fill="#e4eee5" stroke="#356d61" stroke-width="2"/>
+<text x="1038" y="477" text-anchor="middle" font-size="17" font-weight="bold">DOCS + SHARED CONTEXT</text>
+<path d="M1038 497V510" stroke="#34596b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="934" y="520" width="208" height="43" rx="6" fill="#e4eee5" stroke="#356d61" stroke-width="2"/>
+<text x="1038" y="547" text-anchor="middle" font-size="18" font-weight="bold">CORE SYSTEM</text>
+<text x="112" y="629" font-size="21" font-weight="bold" fill="#34596b">HANDOFF CHECKLIST</text>
+<g stroke="#356d61" stroke-width="2" fill="none"><rect x="113" y="645" width="20" height="20" rx="2"/><path d="M117 654L122 660 131 648"/><rect x="476" y="645" width="20" height="20" rx="2"/><path d="M480 654L485 660 494 648"/><rect x="865" y="645" width="20" height="20" rx="2"/><path d="M869 654L874 660 883 648"/></g>
+<text x="145" y="662" font-size="19">Document the why</text><text x="508" y="662" font-size="19">Share system knowledge</text><text x="897" y="662" font-size="19">Test and troubleshoot</text>
+</g>
+<rect x="112" y="692" width="1238" height="65" rx="5" fill="#e9dfbf" fill-opacity=".8"/>
+<text x="731" y="732" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-style="italic" fill="#243743">“If you left tomorrow, how easily could another developer maintain your software?”</text>
+</svg>
