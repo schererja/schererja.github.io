@@ -204,7 +204,7 @@ main > article[data-toc] a {
 
 main > article[data-toc] header,
 main > article[data-toc] .content {
-  max-width: 72ch;
+  max-width: 60rem;
 }
 
 main > article[data-toc] header {
@@ -222,11 +222,47 @@ main > article[data-toc] header h1 {
 
 main > article[data-toc] .content {
   font-size: 1.0625rem;
-  line-height: 1.75;
+  line-height: 1.7;
 }
 
 @media (max-width: 36rem) {
   .writing-list li {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
+/* Technical articles: make better use of desktop space without widening mobile layouts. */
+@media (min-width: 1200px) {
+  #main-wrapper:has(main > article[data-toc]) > .container {
+    width: 100%;
+    max-width: 84rem;
+    padding-inline: clamp(1rem, 2vw, 2rem) !important;
+  }
+
+  #main-wrapper:has(main > article[data-toc]) main,
+  #main-wrapper:has(main > article[data-toc]) #tail-wrapper {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    max-width: 64rem;
+    padding-inline: 1.5rem !important;
+  }
+
+  #main-wrapper:has(main > article[data-toc]) #panel-wrapper {
+    flex: 0 0 15rem;
+    width: 15rem;
+    max-width: 15rem;
+  }
+
+  main > article[data-toc] .content {
+    font-size: 1.125rem;
+  }
+
+  main > article[data-toc] header .preview-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
   }
 }
